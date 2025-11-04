@@ -1,6 +1,8 @@
 # Module 2
 
 ## Cours
+<iframe width="640" height="360" src="https://youtube.com/embed/DX8LUYGB_jU?si=R-naw3ZdUCET4IWt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 <iframe src="https://docs.google.com/presentation/d/1YgV2ruYl32dc4citHOQK75fR0M9O0j5B/preview" width="640" height="480" allow="autoplay"></iframe>
 
 ## Pratique
